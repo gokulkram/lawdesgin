@@ -42,6 +42,37 @@ general terms *without* a fact-sheet source, or deliberately left out — check 
 - Workers' comp pays medical care and part of lost wages but no pain and suffering; report injuries "promptly" (the 30-day rule was left out).
 - Left out: expert-declaration requirements and §364 notice contents; MICRA attorney-fee limits and periodic payments; collateral-source rules; premises "knew or should have known" notice standard and open-and-obvious doctrine; design-defect tests; comp insurer's lien on third-party recoveries; what a government claim must contain and agency response time.
 
+## New practice-area drafts (added 2026-12-16, unpublished) — confirm and verify before publishing
+Created as drafts in the admin panel: /mesothelioma, /personal-injury, /lemon-law, /employment. Written
+in general terms; none of the facts below are on the fact sheet (content/FACTS.md).
+- **Firm scope:** confirm the firm takes mesothelioma, lemon law and employment cases. Lemon law and
+  employment are not personal injury; if they are referred out, rewrite or drop "How California Law handles…".
+  If taken, add them to the contact form's case types (Site settings).
+- **Mesothelioma:** asbestos illnesses have their own deadline, shorter than two years, running from
+  diagnosis or disability; a separate short deadline for the family after a death; courts can give
+  seriously ill plaintiffs trial priority; trust claims can run alongside lawsuits; veterans' benefits
+  alongside civil claims; punitive damages where a company hid the danger; a pending case can continue after death.
+- **Lemon law:** names the Song-Beverly Consumer Warranty Act; covers used/certified pre-owned vehicles
+  under the manufacturer's warranty, leases and some business vehicles; "reasonable number" of attempts
+  depends on the defect; presumption for early repeated repairs/long downtime (no thresholds stated);
+  repurchase vs. replacement with a mileage offset; incidental costs; civil penalty for willful violations;
+  manufacturer pays the winning consumer's attorney's fees; manufacturer arbitration not binding on the
+  consumer; contract arbitration clauses; time limits. Used/CPO cars: reworded after *Rodriguez v. FCA US*
+  (Cal. Supreme Court, 2024), which limited the refund-or-replace remedy for used cars with a remaining
+  manufacturer warranty — confirm the wording. Not mentioned: 2025 procedural changes for some
+  manufacturers — check whether they should be.
+- **Employment:** FEHA protected characteristics (list); harassment rules apply to nearly every employer;
+  CRD complaint and right-to-sue before a FEHA lawsuit; daily overtime; meal/rest break premiums;
+  late-final-pay penalties; expense reimbursement; claims for the state for Labor Code violations;
+  fee-shifting; reinstatement; job-protected leave and accommodation duties. No deadlines are stated as numbers.
+- **Personal injury:** overview only; uses fact-sheet items (§335.1, §911.2, §340.5, §1431.2) plus general
+  statements (four negligence elements, strict liability for products and dog bites, employer responsibility).
+- **/paralysis** (draft): focused on types of paralysis and non-spinal causes (missed stroke, surgical and
+  anesthesia errors, birth injuries, nerve damage), lifetime care, and protecting benefits; links to
+  /spinal-cord-injury-lawyer for spinal detail. Verify the general statements on special needs trusts,
+  health-plan repayment claims, and benefit eligibility. Consider dropping "& Paralysis" from the spinal cord
+  page's H1 so the two pages don't compete in search.
+
 ## Local facts that may change or couldn't be fetched directly
 - Sacramento: civil matters moved to the Tani G. Cantil-Sakauye Courthouse (500 G St.) on April 13, 2026 — confirmed only through search excerpts of saccourt.ca.gov (the site blocks automated access).
 - These official pages block automated checks (403) or timed out; confirm they open in a browser: rc-hr.com (Riverside County claims), riverside.courts.ca.gov, rm.sbcounty.gov, bart.gov insurance page, lapdonline.org report page, saccourt.ca.gov, the SacRT claim-instructions PDF.

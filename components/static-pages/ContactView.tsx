@@ -37,7 +37,7 @@ export default async function ContactView({ t }: { t: ContactText }) {
         </div>
       </section>
 
-      <Locations variant="tiles" />
+      <Locations variant="tiles" showPhone />
     </main>
   );
 }

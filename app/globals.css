@@ -507,6 +507,7 @@ html:has(.lead-modal[open]) { overflow: hidden; }
 .office:last-child div { right: 16px; }
 .office strong { display: block; font-size: 1.02rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; text-wrap: balance; }
 .office div span { display: block; font-size: .82rem; color: rgba(255,255,255,.72); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.office div .office__phone { margin-top: 2px; color: var(--gold-300); font-weight: 600; font-variant-numeric: tabular-nums; }
 .office div { transition: opacity .6s ease; }
 /* hovered (or keyboard-focused) panel: wider, full colour and brightness, slow zoom, gold code and line */
 .office:hover, .office:focus-visible { flex-grow: 2.3; }
@@ -1263,7 +1264,7 @@ fieldset.field { border: 0; padding: 0; min-width: 0; }
 }
 .mad__story textarea::placeholder { color: rgba(15,42,74,.42); }
 .mad__story textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,162,75,.18); }
-.mad__story.is-invalid textarea { border-color: #c0392b; }
+.mad__optional { font-weight: 400; color: rgba(15,42,74,.55); }
 /* errors: plain red text under the sentence, no box */
 .mad__errors { list-style: none; margin: 10px 0 0; padding: 0; color: #B3261E; font-size: .88rem; font-weight: 500; }
 .mad__errors li + li { margin-top: 2px; }
