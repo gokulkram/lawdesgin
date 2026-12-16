@@ -184,9 +184,9 @@ const countWord = (n: number) => COUNT_WORDS[n] ?? String(n);
 
 // variant "tiles": dark band with a strip of photo tiles (home page).
 // variant "cards" (default): cards with address and phone (contact page).
-export async function Locations({ tight = false, variant = "cards" }: { tight?: boolean; variant?: "cards" | "tiles" }) {
+export async function Locations({ tight = false, variant = "cards", showPhone = false }: { tight?: boolean; variant?: "cards" | "tiles"; showPhone?: boolean }) {
   const { firm, officeHref } = await getContent();
-  const heading = `${countWord(firm.offices.length)} California office${firm.offices.length === 1 ? "" : "s"}, one standard of care`;
+  const heading = `${countWord(firm.offices.length)} California location${firm.offices.length === 1 ? "" : "s"}, one standard of care`;
   if (variant === "tiles") {
     return (
       <section className="offices" id="offices" aria-labelledby="offices-title">
@@ -206,6 +206,8 @@ export async function Locations({ tight = false, variant = "cards" }: { tight?: 
                 <div>
                   <strong>{o.label}</strong>
                   <span>{/main/i.test(o.kind) ? "Main office" : o.locality}</span>
+                  {/* plain text: the whole tile is already a link, so the number can't be a tel: link here */}
+                  {showPhone && o.phone && <span className="office__phone">{o.phone}</span>}
                 </div>
               </Link>
             ))}
